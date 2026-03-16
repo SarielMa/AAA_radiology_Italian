@@ -1,0 +1,2 @@
+# python prepare_data.py --input_json data/project-2-at-2026-03-13-22-10-9cb1d4cf.json --output_arrow data/first20_dataset.arrow
+python prepare_data_base.py --input_json data/project-2-at-2026-03-13-22-10-9cb1d4cf.json --output_arrow data/first20_dataset_base.arrow
